@@ -1,0 +1,71 @@
+#lower-deck{
+    background-color: rgb(214, 214, 214);
+    box-shadow: 12px;
+    border-radius: 20px;
+    backdrop-filter: "blur";
+    margin-top: 100px;
+    margin-left: 500px;
+    width: 220px;
+    height: 650px;
+}
+
+#upper-deck{
+    background-color: rgb(214, 214, 214);
+    box-shadow: 10px;
+    border-radius: 20px;
+    backdrop-filter: "blur";
+    margin-top: -950px;
+    margin-left: 730px;
+    width: 200px;
+    height: 650px;
+}
+
+.deck{
+    margin-top: 150%;
+    margin-left: 10%;    
+}
+
+.seat {
+    margin-top: 15%;
+    margin-left: 5%;
+    width: 45%;
+    height: 39.5%;
+    border-radius: 10px;
+}
+
+.singleseat {
+    margin-top: 93%;
+    margin-left: 22%;
+    border-radius: 8px;
+    width: 41%;
+    height: 24.5%;
+}
+
+.seats {
+    width: 80%;
+    height: 80%;
+    margin-top: -271%;
+    margin-left: 45%;
+}
+
+.seatings1 {
+    width: 45%;
+    height: 40%;
+    margin-top: -129%;
+    margin-left: 43%;
+}
+
+.seatings2 {
+    width: 45%;
+    height: 40%;
+    margin-top: -130%;
+    margin-left: 70%;
+}
+
+.sit-seat {
+    margin-bottom: -150%;
+    margin-left: 5%;
+    width: 23%;
+    height: 7.5%;
+    border-radius: 10px;
+}
